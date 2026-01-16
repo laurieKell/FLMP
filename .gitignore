@@ -1,0 +1,23 @@
+# R
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+*.Rproj
+*.Rproj.user
+
+# Build
+*.tar.gz
+*.zip
+man/*.Rd
+.Rcheck/
+inst/doc/
+
+# Documentation
+docs/
+
+# Misc
+.DS_Store
+*.swp
+*~
+.cache/

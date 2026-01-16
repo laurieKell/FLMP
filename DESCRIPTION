@@ -1,0 +1,26 @@
+Package: FLMP
+Type: Package
+Title: Empirical Management Procedures for Fisheries
+Version: 0.0.1
+Authors@R: person("Laurence", "Kell", email = "laurie@seaplusplus.co.uk", role = c("aut", "cre"))
+Description: FLMP provides tools as part of FLR for developing empirical indices. It includes functions for creating a range of indicators, and comparing these to stock status from operating (i.e. simulation) models or data rich stocks. For evaluation of classification skill a variety of metrics are used, including Reciever Operator Chareristics.
+Tools for conducting Management Straegy Evalution include running open and closed projections under different management scenarios.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.1
+Imports:
+    FLCore (>= 2.6.0),
+    FLasher (>= 0.7.0),
+    FLRebuild (>= 0.0.1),
+    dplyr,
+    purrr,
+    pROC
+Suggests:
+    testthat,
+    knitr,
+    rmarkdown
+Remotes:
+    flr/FLCore,
+    flr/FLasher,
+    flr/FLRebuild
